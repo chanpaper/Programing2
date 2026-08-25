@@ -1,0 +1,1471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>프로그래밍 기초 자격증 연습문제 400문항 - 다양화 버전</title>
+<style>
+body{font-family:'Malgun Gothic',Arial,sans-serif;line-height:1.58;margin:36px;color:#111;background:#fff}h1{text-align:center;border-bottom:3px solid #222;padding-bottom:12px}h2{margin-top:40px;background:#eef3f8;padding:11px 13px;border-left:7px solid #345}h3{margin-top:22px;color:#1f3a5f}.meta{color:#555;text-align:center}.toc{background:#fafafa;border:1px solid #ddd;padding:14px;margin:20px 0}.question{background:#f7f7f7;border:1px solid #ddd;padding:12px;white-space:pre-wrap;font-family:Consolas,'Courier New','Malgun Gothic',monospace}details{margin-top:8px;padding:8px 12px;background:#fff7e6;border-left:5px solid #f0a000}summary{cursor:pointer;font-weight:bold}.answer{white-space:pre-wrap;font-family:Consolas,'Courier New','Malgun Gothic',monospace;margin-top:8px}.tag{display:inline-block;background:#e8eef7;border:1px solid #cad6e6;border-radius:12px;padding:1px 8px;font-size:12px;color:#26415f}.pagebreak{page-break-before:always}@media print{details{break-inside:avoid}details:not([open]) .answer{display:block}summary{display:none}}
+</style>
+</head>
+<body>
+<h1>프로그래밍 기초 자격증 연습문제 400문항</h1>
+<p class="meta">다양화 버전 · Linux 명령어 100문항 · Java 100문항 · Python 100문항 · SQL 100문항<br>기본 문법, 명령어, 실행결과, 빈칸, 개념 확인, 짧은 코드 분석 중심</p>
+<div class="toc"><strong>목차</strong><ol><li>Linux 명령어 문제 100개</li><li>Java 문제 100개</li><li>Python 문제 100개</li><li>SQL 문제 100개</li></ol><p>각 문항의 정답은 <strong>정답 보기</strong>를 눌러 확인할 수 있습니다. 인쇄 시에는 정답도 함께 표시되도록 설정했습니다.</p></div>
+<h2>Linux 문제 100개</h2>
+<h3>Linux 1. 현재 경로 확인 <span class="tag">Linux</span></h3>
+<div class="question">현재 작업 디렉터리의 절대경로를 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">pwd</div></details>
+<h3>Linux 2. 자세한 목록 출력 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리의 파일 목록을 권한, 소유자, 크기, 수정 시간까지 자세히 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ls -l</div></details>
+<h3>Linux 3. 숨김 파일 출력 <span class="tag">Linux</span></h3>
+<div class="question">숨김 파일까지 포함하여 현재 디렉터리의 모든 파일을 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ls -a</div></details>
+<h3>Linux 4. 상위 디렉터리 이동 <span class="tag">Linux</span></h3>
+<div class="question">현재 위치에서 상위 디렉터리로 이동하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cd ..</div></details>
+<h3>Linux 5. 홈 디렉터리 이동 <span class="tag">Linux</span></h3>
+<div class="question">현재 사용자의 홈 디렉터리로 이동하는 가장 간단한 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cd 또는 cd ~</div></details>
+<h3>Linux 6. 중간 디렉터리 포함 생성 <span class="tag">Linux</span></h3>
+<div class="question">a/b/c 디렉터리를 중간 경로가 없어도 한 번에 생성하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">mkdir -p a/b/c</div></details>
+<h3>Linux 7. 빈 디렉터리 삭제 <span class="tag">Linux</span></h3>
+<div class="question">비어 있는 old 디렉터리를 삭제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">rmdir old</div></details>
+<h3>Linux 8. 파일 삭제 <span class="tag">Linux</span></h3>
+<div class="question">memo.txt 파일을 삭제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">rm memo.txt</div></details>
+<h3>Linux 9. 디렉터리 재귀 삭제 <span class="tag">Linux</span></h3>
+<div class="question">logs 디렉터리와 그 안의 모든 내용을 삭제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">rm -r logs</div></details>
+<h3>Linux 10. 파일 복사 <span class="tag">Linux</span></h3>
+<div class="question">a.txt 파일을 b.txt 파일로 복사하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cp a.txt b.txt</div></details>
+<h3>Linux 11. 디렉터리 복사 <span class="tag">Linux</span></h3>
+<div class="question">src 디렉터리 전체를 backup 디렉터리로 복사하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cp -r src backup</div></details>
+<h3>Linux 12. 이름 변경 <span class="tag">Linux</span></h3>
+<div class="question">old.txt 파일 이름을 new.txt로 변경하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">mv old.txt new.txt</div></details>
+<h3>Linux 13. 빈 파일 생성 <span class="tag">Linux</span></h3>
+<div class="question">빈 파일 result.log를 생성하거나 수정 시간을 현재로 갱신하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">touch result.log</div></details>
+<h3>Linux 14. 파일 내용 출력 <span class="tag">Linux</span></h3>
+<div class="question">config.txt 파일 전체 내용을 화면에 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cat config.txt</div></details>
+<h3>Linux 15. 페이지 단위 보기 <span class="tag">Linux</span></h3>
+<div class="question">긴 파일 manual.txt를 페이지 단위로 넘겨 보기에 적절한 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">less manual.txt</div></details>
+<h3>Linux 16. 앞부분 출력 <span class="tag">Linux</span></h3>
+<div class="question">app.log 파일의 처음 5줄만 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">head -n 5 app.log</div></details>
+<h3>Linux 17. 끝부분 출력 <span class="tag">Linux</span></h3>
+<div class="question">app.log 파일의 마지막 20줄만 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">tail -n 20 app.log</div></details>
+<h3>Linux 18. 로그 실시간 확인 <span class="tag">Linux</span></h3>
+<div class="question">server.log 파일 끝부분을 실시간으로 계속 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">tail -f server.log</div></details>
+<h3>Linux 19. 파일 종류 확인 <span class="tag">Linux</span></h3>
+<div class="question">run.sh 파일이 텍스트인지 실행 파일인지 등 파일 종류를 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">file run.sh</div></details>
+<h3>Linux 20. 파일 상세 메타데이터 <span class="tag">Linux</span></h3>
+<div class="question">data.txt 파일의 권한, 크기, inode, 시간 정보 등을 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">stat data.txt</div></details>
+<h3>Linux 21. 문자열 검색 <span class="tag">Linux</span></h3>
+<div class="question">app.log에서 ERROR가 포함된 줄을 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">grep ERROR app.log</div></details>
+<h3>Linux 22. 대소문자 무시 검색 <span class="tag">Linux</span></h3>
+<div class="question">readme.txt에서 linux를 대소문자 구분 없이 검색하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">grep -i linux readme.txt</div></details>
+<h3>Linux 23. 제외 검색 <span class="tag">Linux</span></h3>
+<div class="question">app.log에서 DEBUG가 포함되지 않은 줄만 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">grep -v DEBUG app.log</div></details>
+<h3>Linux 24. 줄번호 포함 검색 <span class="tag">Linux</span></h3>
+<div class="question">main.c에서 TODO가 포함된 줄을 줄번호와 함께 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">grep -n TODO main.c</div></details>
+<h3>Linux 25. 하위 디렉터리 재귀 검색 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리 이하 모든 파일에서 password 문자열을 재귀적으로 검색하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">grep -r password .</div></details>
+<h3>Linux 26. 이름으로 파일 찾기 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리 이하에서 확장자가 .log인 파일을 찾는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">find . -name &quot;*.log&quot;</div></details>
+<h3>Linux 27. 일반 파일만 찾기 <span class="tag">Linux</span></h3>
+<div class="question">/tmp 아래에서 일반 파일만 찾는 find 조건을 포함한 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">find /tmp -type f</div></details>
+<h3>Linux 28. 디렉터리만 찾기 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리 이하에서 디렉터리만 찾는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">find . -type d</div></details>
+<h3>Linux 29. 크기 조건 검색 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리 이하에서 10MB보다 큰 파일을 찾는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">find . -size +10M</div></details>
+<h3>Linux 30. 수정일 조건 검색 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리 이하에서 최근 7일 이내 수정된 파일을 찾는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">find . -mtime -7</div></details>
+<h3>Linux 31. 문자 정렬 <span class="tag">Linux</span></h3>
+<div class="question">names.txt 파일 내용을 사전순으로 정렬하여 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sort names.txt</div></details>
+<h3>Linux 32. 숫자 정렬 <span class="tag">Linux</span></h3>
+<div class="question">nums.txt 파일 내용을 숫자 기준으로 정렬하여 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sort -n nums.txt</div></details>
+<h3>Linux 33. 중복 제거 <span class="tag">Linux</span></h3>
+<div class="question">list.txt에서 중복 행을 제거하려고 한다. 일반적으로 정렬 후 함께 사용하는 명령어 조합을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sort list.txt | uniq</div></details>
+<h3>Linux 34. 중복 개수 세기 <span class="tag">Linux</span></h3>
+<div class="question">list.txt에서 같은 행이 몇 번 나오는지 개수와 함께 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sort list.txt | uniq -c</div></details>
+<h3>Linux 35. 줄 수 세기 <span class="tag">Linux</span></h3>
+<div class="question">app.log 파일의 줄 수만 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">wc -l app.log</div></details>
+<h3>Linux 36. 단어 수 세기 <span class="tag">Linux</span></h3>
+<div class="question">article.txt 파일의 단어 수를 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">wc -w article.txt</div></details>
+<h3>Linux 37. 필드 추출 <span class="tag">Linux</span></h3>
+<div class="question">passwd.txt에서 콜론(:)으로 구분된 첫 번째 필드만 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cut -d ':' -f1 passwd.txt</div></details>
+<h3>Linux 38. awk 필드 출력 <span class="tag">Linux</span></h3>
+<div class="question">data.txt에서 공백으로 구분된 두 번째 필드만 출력하는 awk 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">awk '{print $2}' data.txt</div></details>
+<h3>Linux 39. sed 치환 <span class="tag">Linux</span></h3>
+<div class="question">file.txt에서 old 문자열을 new로 모두 바꾸어 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sed 's/old/new/g' file.txt</div></details>
+<h3>Linux 40. 파일 차이 비교 <span class="tag">Linux</span></h3>
+<div class="question">a.txt와 b.txt의 내용 차이를 줄 단위로 비교하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">diff a.txt b.txt</div></details>
+<h3>Linux 41. 숫자 권한 755 <span class="tag">Linux</span></h3>
+<div class="question">run.sh 파일 권한을 rwxr-xr-x로 변경하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chmod 755 run.sh</div></details>
+<h3>Linux 42. 권한 숫자 변환 <span class="tag">Linux</span></h3>
+<div class="question">rw-r--r-- 권한을 숫자로 표현하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">644</div></details>
+<h3>Linux 43. 소유자 실행 권한 추가 <span class="tag">Linux</span></h3>
+<div class="question">script.sh 파일에 소유자 실행 권한을 추가하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chmod u+x script.sh</div></details>
+<h3>Linux 44. 그룹 쓰기 권한 제거 <span class="tag">Linux</span></h3>
+<div class="question">data.txt 파일에서 그룹의 쓰기 권한을 제거하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chmod g-w data.txt</div></details>
+<h3>Linux 45. 기타 사용자 읽기 권한 제거 <span class="tag">Linux</span></h3>
+<div class="question">secret.txt 파일에서 기타 사용자의 읽기 권한을 제거하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chmod o-r secret.txt</div></details>
+<h3>Linux 46. 소유자 변경 <span class="tag">Linux</span></h3>
+<div class="question">file.txt의 소유자를 user1로 변경하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chown user1 file.txt</div></details>
+<h3>Linux 47. 소유자와 그룹 변경 <span class="tag">Linux</span></h3>
+<div class="question">file.txt의 소유자를 user1, 그룹을 dev로 변경하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chown user1:dev file.txt</div></details>
+<h3>Linux 48. 그룹 변경 <span class="tag">Linux</span></h3>
+<div class="question">report.txt 파일의 그룹만 staff로 변경하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">chgrp staff report.txt</div></details>
+<h3>Linux 49. umask 파일 기본 권한 <span class="tag">Linux</span></h3>
+<div class="question">umask가 022일 때 새 일반 파일의 기본 권한은 보통 무엇인가?</div>
+<details><summary>정답 보기</summary><div class="answer">644 또는 rw-r--r--</div></details>
+<h3>Linux 50. umask 디렉터리 기본 권한 <span class="tag">Linux</span></h3>
+<div class="question">umask가 022일 때 새 디렉터리의 기본 권한은 보통 무엇인가?</div>
+<details><summary>정답 보기</summary><div class="answer">755 또는 rwxr-xr-x</div></details>
+<h3>Linux 51. ls -l 파일 종류 <span class="tag">Linux</span></h3>
+<div class="question">ls -l 결과 첫 글자가 d이면 무엇을 의미하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">디렉터리</div></details>
+<h3>Linux 52. 심볼릭 링크 생성 <span class="tag">Linux</span></h3>
+<div class="question">target.txt를 가리키는 심볼릭 링크 link.txt를 생성하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ln -s target.txt link.txt</div></details>
+<h3>Linux 53. 하드 링크 생성 <span class="tag">Linux</span></h3>
+<div class="question">origin.txt의 하드 링크 hard.txt를 생성하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ln origin.txt hard.txt</div></details>
+<h3>Linux 54. 링크 대상 확인 <span class="tag">Linux</span></h3>
+<div class="question">심볼릭 링크 link.txt가 가리키는 경로를 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">readlink link.txt</div></details>
+<h3>Linux 55. 현재 사용자 확인 <span class="tag">Linux</span></h3>
+<div class="question">현재 로그인한 사용자 이름을 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">whoami</div></details>
+<h3>Linux 56. 사용자 UID/GID 확인 <span class="tag">Linux</span></h3>
+<div class="question">현재 사용자의 UID, GID, 그룹 정보를 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">id</div></details>
+<h3>Linux 57. 소속 그룹 확인 <span class="tag">Linux</span></h3>
+<div class="question">현재 사용자가 속한 그룹 목록을 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">groups</div></details>
+<h3>Linux 58. 비밀번호 변경 <span class="tag">Linux</span></h3>
+<div class="question">현재 사용자의 비밀번호를 변경하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">passwd</div></details>
+<h3>Linux 59. 관리자 권한 실행 <span class="tag">Linux</span></h3>
+<div class="question">일반 사용자가 관리자 권한으로 apt update를 실행하는 명령어 형태를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sudo apt update</div></details>
+<h3>Linux 60. 다른 사용자 셸 전환 <span class="tag">Linux</span></h3>
+<div class="question">root 사용자 환경으로 로그인 셸을 전환하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">su - root</div></details>
+<h3>Linux 61. 프로세스 목록 <span class="tag">Linux</span></h3>
+<div class="question">모든 사용자의 프로세스를 자세히 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ps aux</div></details>
+<h3>Linux 62. 프로세스 이름 검색 <span class="tag">Linux</span></h3>
+<div class="question">nginx라는 이름의 프로세스 PID를 찾는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">pgrep nginx</div></details>
+<h3>Linux 63. PID 종료 <span class="tag">Linux</span></h3>
+<div class="question">PID가 1234인 프로세스에 기본 종료 신호를 보내는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">kill 1234</div></details>
+<h3>Linux 64. 강제 종료 신호 <span class="tag">Linux</span></h3>
+<div class="question">PID 1234 프로세스를 SIGKILL로 강제 종료하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">kill -9 1234</div></details>
+<h3>Linux 65. 실시간 프로세스 확인 <span class="tag">Linux</span></h3>
+<div class="question">CPU/메모리 사용량을 실시간으로 확인하는 대표 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">top</div></details>
+<h3>Linux 66. 작업 목록 <span class="tag">Linux</span></h3>
+<div class="question">현재 셸에서 백그라운드/중지 작업 목록을 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">jobs</div></details>
+<h3>Linux 67. 포그라운드 전환 <span class="tag">Linux</span></h3>
+<div class="question">백그라운드 작업 번호 1을 포그라운드로 가져오는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">fg %1</div></details>
+<h3>Linux 68. 백그라운드 재개 <span class="tag">Linux</span></h3>
+<div class="question">중지된 작업 번호 1을 백그라운드에서 재개하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">bg %1</div></details>
+<h3>Linux 69. 로그아웃 후 계속 실행 <span class="tag">Linux</span></h3>
+<div class="question">run.sh를 로그아웃 후에도 계속 실행하고 백그라운드로 보내는 명령어 형태를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">nohup ./run.sh &amp;</div></details>
+<h3>Linux 70. 디스크 사용량 <span class="tag">Linux</span></h3>
+<div class="question">파일 시스템의 디스크 사용량을 사람이 읽기 쉬운 단위로 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">df -h</div></details>
+<h3>Linux 71. 디렉터리 용량 <span class="tag">Linux</span></h3>
+<div class="question">현재 디렉터리 전체 용량을 요약해서 사람이 읽기 쉬운 단위로 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">du -sh .</div></details>
+<h3>Linux 72. 메모리 확인 <span class="tag">Linux</span></h3>
+<div class="question">메모리 사용량을 사람이 읽기 쉬운 단위로 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">free -h</div></details>
+<h3>Linux 73. 부팅 후 동작 시간 <span class="tag">Linux</span></h3>
+<div class="question">시스템이 얼마나 오래 실행 중인지 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">uptime</div></details>
+<h3>Linux 74. 커널/시스템 정보 <span class="tag">Linux</span></h3>
+<div class="question">커널 이름, 버전 등 시스템 정보를 자세히 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">uname -a</div></details>
+<h3>Linux 75. 호스트명 확인 <span class="tag">Linux</span></h3>
+<div class="question">현재 시스템의 호스트명을 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">hostname</div></details>
+<h3>Linux 76. 날짜 출력 형식 <span class="tag">Linux</span></h3>
+<div class="question">현재 날짜를 YYYY-MM-DD 형식으로 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">date +%F</div></details>
+<h3>Linux 77. 달력 출력 <span class="tag">Linux</span></h3>
+<div class="question">현재 달의 달력을 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cal</div></details>
+<h3>Linux 78. 환경 변수 목록 <span class="tag">Linux</span></h3>
+<div class="question">현재 셸의 환경 변수 목록을 출력하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">env</div></details>
+<h3>Linux 79. 환경 변수 설정 <span class="tag">Linux</span></h3>
+<div class="question">LANG 변수를 ko_KR.UTF-8로 현재 셸과 하위 프로세스에 적용하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">export LANG=ko_KR.UTF-8</div></details>
+<h3>Linux 80. 표준 출력 덮어쓰기 <span class="tag">Linux</span></h3>
+<div class="question">echo hello의 출력으로 out.txt를 새로 만들거나 덮어쓰는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">echo hello &gt; out.txt</div></details>
+<h3>Linux 81. 표준 출력 추가 <span class="tag">Linux</span></h3>
+<div class="question">echo hello의 출력을 out.txt 끝에 추가하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">echo hello &gt;&gt; out.txt</div></details>
+<h3>Linux 82. 표준 오류 리다이렉션 <span class="tag">Linux</span></h3>
+<div class="question">command 실행 중 발생한 표준 오류만 err.log로 저장하는 형식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">command 2&gt; err.log</div></details>
+<h3>Linux 83. 출력과 오류 함께 저장 <span class="tag">Linux</span></h3>
+<div class="question">command의 표준 출력과 표준 오류를 모두 all.log에 저장하는 형식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">command &gt; all.log 2&gt;&amp;1</div></details>
+<h3>Linux 84. 파이프 <span class="tag">Linux</span></h3>
+<div class="question">ls 결과에서 txt가 포함된 줄만 보이도록 파이프를 사용한 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ls | grep txt</div></details>
+<h3>Linux 85. tee 사용 <span class="tag">Linux</span></h3>
+<div class="question">echo ok 결과를 화면에도 출력하고 result.txt에도 저장하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">echo ok | tee result.txt</div></details>
+<h3>Linux 86. xargs 사용 <span class="tag">Linux</span></h3>
+<div class="question">files.txt에 적힌 파일명을 rm 명령의 인자로 넘겨 삭제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">cat files.txt | xargs rm</div></details>
+<h3>Linux 87. tar gzip 압축 <span class="tag">Linux</span></h3>
+<div class="question">backup 디렉터리를 backup.tar.gz로 압축하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">tar -czf backup.tar.gz backup</div></details>
+<h3>Linux 88. tar gzip 해제 <span class="tag">Linux</span></h3>
+<div class="question">backup.tar.gz 파일을 현재 디렉터리에 압축 해제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">tar -xzf backup.tar.gz</div></details>
+<h3>Linux 89. gzip 압축 <span class="tag">Linux</span></h3>
+<div class="question">data.log 파일을 gzip 형식으로 압축하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">gzip data.log</div></details>
+<h3>Linux 90. gzip 해제 <span class="tag">Linux</span></h3>
+<div class="question">data.log.gz 파일을 gzip 해제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">gunzip data.log.gz</div></details>
+<h3>Linux 91. zip 해제 <span class="tag">Linux</span></h3>
+<div class="question">archive.zip 파일의 압축을 해제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">unzip archive.zip</div></details>
+<h3>Linux 92. ping 횟수 제한 <span class="tag">Linux</span></h3>
+<div class="question">example.com으로 ICMP 요청을 4번만 보내는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ping -c 4 example.com</div></details>
+<h3>Linux 93. HTTP 헤더 확인 <span class="tag">Linux</span></h3>
+<div class="question">https://example.com의 HTTP 응답 헤더만 확인하는 curl 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">curl -I https://example.com</div></details>
+<h3>Linux 94. 파일 다운로드 <span class="tag">Linux</span></h3>
+<div class="question">https://example.com/a.txt 파일을 내려받는 대표 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">wget https://example.com/a.txt</div></details>
+<h3>Linux 95. IP 주소 확인 <span class="tag">Linux</span></h3>
+<div class="question">네트워크 인터페이스의 IP 주소를 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ip addr</div></details>
+<h3>Linux 96. 열린 포트 확인 <span class="tag">Linux</span></h3>
+<div class="question">TCP/UDP LISTEN 포트를 숫자로 확인하는 ss 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ss -tuln</div></details>
+<h3>Linux 97. 원격 접속 <span class="tag">Linux</span></h3>
+<div class="question">user 계정으로 192.168.0.10 서버에 SSH 접속하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ssh user@192.168.0.10</div></details>
+<h3>Linux 98. 원격 복사 <span class="tag">Linux</span></h3>
+<div class="question">local.txt를 user@host의 /tmp 디렉터리로 복사하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">scp local.txt user@host:/tmp/</div></details>
+<h3>Linux 99. crontab 편집 <span class="tag">Linux</span></h3>
+<div class="question">현재 사용자의 cron 작업을 편집하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">crontab -e</div></details>
+<h3>Linux 100. 서비스 상태 확인 <span class="tag">Linux</span></h3>
+<div class="question">systemd 환경에서 nginx 서비스 상태를 확인하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">systemctl status nginx</div></details>
+<h2>Java 문제 100개</h2>
+<h3>Java 1. main 메서드 <span class="tag">Java</span></h3>
+<div class="question">Java 프로그램 시작점으로 사용하는 main 메서드 선언을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">public static void main(String[] args)</div></details>
+<h3>Java 2. 컴파일 명령 <span class="tag">Java</span></h3>
+<div class="question">Main.java 파일을 컴파일하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">javac Main.java</div></details>
+<h3>Java 3. 실행 명령 <span class="tag">Java</span></h3>
+<div class="question">컴파일된 Main 클래스를 실행하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">java Main</div></details>
+<h3>Java 4. 정수 변수 선언 <span class="tag">Java</span></h3>
+<div class="question">정수 10을 저장하는 int 변수 n을 선언하고 초기화하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">int n = 10;</div></details>
+<h3>Java 5. 실수 변수 선언 <span class="tag">Java</span></h3>
+<div class="question">실수 3.14를 저장하는 double 변수 pi를 선언하고 초기화하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">double pi = 3.14;</div></details>
+<h3>Java 6. 문자 변수 선언 <span class="tag">Java</span></h3>
+<div class="question">문자 A를 저장하는 char 변수 ch를 선언하고 초기화하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">char ch = 'A';</div></details>
+<h3>Java 7. 논리 변수 선언 <span class="tag">Java</span></h3>
+<div class="question">참 값을 저장하는 boolean 변수 flag를 선언하고 초기화하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">boolean flag = true;</div></details>
+<h3>Java 8. 상수 선언 <span class="tag">Java</span></h3>
+<div class="question">값을 다시 변경할 수 없는 int 상수 MAX를 100으로 선언하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">final int MAX = 100;</div></details>
+<h3>Java 9. 정수 나눗셈 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int a = 7 / 2;
+System.out.println(a);</div>
+<details><summary>정답 보기</summary><div class="answer">3</div></details>
+<h3>Java 10. 실수 나눗셈 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+System.out.println(7 / 2.0);</div>
+<details><summary>정답 보기</summary><div class="answer">3.5</div></details>
+<h3>Java 11. 나머지 연산 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+System.out.println(17 % 5);</div>
+<details><summary>정답 보기</summary><div class="answer">2</div></details>
+<h3>Java 12. 연산 우선순위 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+System.out.println(2 + 3 * 4);</div>
+<details><summary>정답 보기</summary><div class="answer">14</div></details>
+<h3>Java 13. 증감 연산자 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int a = 5;
+int b = a++ + ++a;
+System.out.println(a + &quot; &quot; + b);</div>
+<details><summary>정답 보기</summary><div class="answer">7 12</div></details>
+<h3>Java 14. 복합 대입 연산 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int n = 10;
+n += 5;
+n *= 2;
+System.out.println(n);</div>
+<details><summary>정답 보기</summary><div class="answer">30</div></details>
+<h3>Java 15. 강제 형변환 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+double d = 3.9;
+int n = (int) d;
+System.out.println(n);</div>
+<details><summary>정답 보기</summary><div class="answer">3</div></details>
+<h3>Java 16. 문자열 변환 <span class="tag">Java</span></h3>
+<div class="question">정수 n을 문자열로 변환할 때 사용할 수 있는 메서드 하나를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">String.valueOf(n) 또는 Integer.toString(n)</div></details>
+<h3>Java 17. if 실행결과 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int score = 75;
+if (score &gt;= 60) System.out.println(&quot;PASS&quot;);
+else System.out.println(&quot;FAIL&quot;);</div>
+<details><summary>정답 보기</summary><div class="answer">PASS</div></details>
+<h3>Java 18. switch 실행결과 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int day = 2;
+switch (day) {
+    case 1: System.out.println(&quot;MON&quot;); break;
+    case 2: System.out.println(&quot;TUE&quot;); break;
+    default: System.out.println(&quot;ETC&quot;);
+}</div>
+<details><summary>정답 보기</summary><div class="answer">TUE</div></details>
+<h3>Java 19. 삼항 연산자 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int n = 8;
+System.out.println(n % 2 == 0 ? &quot;EVEN&quot; : &quot;ODD&quot;);</div>
+<details><summary>정답 보기</summary><div class="answer">EVEN</div></details>
+<h3>Java 20. for 합계 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int sum = 0;
+for (int i = 1; i &lt;= 5; i++) sum += i;
+System.out.println(sum);</div>
+<details><summary>정답 보기</summary><div class="answer">15</div></details>
+<h3>Java 21. while 반복 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int n = 1;
+while (n &lt; 8) n *= 2;
+System.out.println(n);</div>
+<details><summary>정답 보기</summary><div class="answer">8</div></details>
+<h3>Java 22. do while <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int n = 10;
+do {
+    n++;
+} while (n &lt; 5);
+System.out.println(n);</div>
+<details><summary>정답 보기</summary><div class="answer">11</div></details>
+<h3>Java 23. break <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+for (int i = 1; i &lt;= 5; i++) {
+    if (i == 3) break;
+    System.out.print(i);
+}</div>
+<details><summary>정답 보기</summary><div class="answer">12</div></details>
+<h3>Java 24. continue <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+for (int i = 1; i &lt;= 5; i++) {
+    if (i % 2 == 0) continue;
+    System.out.print(i);
+}</div>
+<details><summary>정답 보기</summary><div class="answer">135</div></details>
+<h3>Java 25. 향상된 for문 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int[] arr = {2, 4, 6};
+int sum = 0;
+for (int n : arr) sum += n;
+System.out.println(sum);</div>
+<details><summary>정답 보기</summary><div class="answer">12</div></details>
+<h3>Java 26. 배열 생성 <span class="tag">Java</span></h3>
+<div class="question">정수 3개를 저장할 수 있는 int 배열 arr을 생성하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">int[] arr = new int[3];</div></details>
+<h3>Java 27. 배열 길이 <span class="tag">Java</span></h3>
+<div class="question">배열 arr의 길이를 구하는 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">arr.length</div></details>
+<h3>Java 28. 배열 값 변경 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int[] arr = {1, 2, 3};
+arr[1] = arr[0] + arr[2];
+System.out.println(arr[1]);</div>
+<details><summary>정답 보기</summary><div class="answer">4</div></details>
+<h3>Java 29. 2차원 배열 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int[][] a = {{1, 2}, {3, 4}};
+System.out.println(a[1][0]);</div>
+<details><summary>정답 보기</summary><div class="answer">3</div></details>
+<h3>Java 30. 배열 기본값 <span class="tag">Java</span></h3>
+<div class="question">new int[2]로 생성한 배열 요소의 기본값은 무엇인가?</div>
+<details><summary>정답 보기</summary><div class="answer">0</div></details>
+<h3>Java 31. 배열 범위 오류 <span class="tag">Java</span></h3>
+<div class="question">길이가 3인 배열 arr에서 arr[3]에 접근할 때 발생하는 대표 예외를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ArrayIndexOutOfBoundsException</div></details>
+<h3>Java 32. 배열 정렬 <span class="tag">Java</span></h3>
+<div class="question">int[] arr = {3, 1, 2}; 를 오름차순 정렬하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Arrays.sort(arr);</div></details>
+<h3>Java 33. 배열 문자열 출력 <span class="tag">Java</span></h3>
+<div class="question">배열 arr의 내용을 [1, 2, 3] 형태로 출력할 때 사용하는 메서드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Arrays.toString(arr)</div></details>
+<h3>Java 34. 문자열 equals <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String a = new String(&quot;java&quot;);
+String b = &quot;java&quot;;
+System.out.println(a.equals(b));</div>
+<details><summary>정답 보기</summary><div class="answer">true</div></details>
+<h3>Java 35. 문자열 참조 비교 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String a = new String(&quot;java&quot;);
+String b = new String(&quot;java&quot;);
+System.out.println(a == b);</div>
+<details><summary>정답 보기</summary><div class="answer">false</div></details>
+<h3>Java 36. substring <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String s = &quot;Spring&quot;;
+System.out.println(s.substring(1, 4));</div>
+<details><summary>정답 보기</summary><div class="answer">pri</div></details>
+<h3>Java 37. charAt <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String s = &quot;Java&quot;;
+System.out.println(s.charAt(2));</div>
+<details><summary>정답 보기</summary><div class="answer">v</div></details>
+<h3>Java 38. indexOf <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String s = &quot;banana&quot;;
+System.out.println(s.indexOf(&quot;na&quot;));</div>
+<details><summary>정답 보기</summary><div class="answer">2</div></details>
+<h3>Java 39. contains <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String s = &quot;database&quot;;
+System.out.println(s.contains(&quot;base&quot;));</div>
+<details><summary>정답 보기</summary><div class="answer">true</div></details>
+<h3>Java 40. replace <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String s = &quot;2026-08-20&quot;;
+System.out.println(s.replace(&quot;-&quot;, &quot;/&quot;));</div>
+<details><summary>정답 보기</summary><div class="answer">2026/08/20</div></details>
+<h3>Java 41. split <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+String s = &quot;A,B,C&quot;;
+String[] arr = s.split(&quot;,&quot;);
+System.out.println(arr.length);</div>
+<details><summary>정답 보기</summary><div class="answer">3</div></details>
+<h3>Java 42. StringBuilder append <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+StringBuilder sb = new StringBuilder();
+sb.append(&quot;A&quot;).append(&quot;B&quot;);
+System.out.println(sb.toString());</div>
+<details><summary>정답 보기</summary><div class="answer">AB</div></details>
+<h3>Java 43. StringBuilder reverse <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+StringBuilder sb = new StringBuilder(&quot;abc&quot;);
+System.out.println(sb.reverse());</div>
+<details><summary>정답 보기</summary><div class="answer">cba</div></details>
+<h3>Java 44. 문자열 불변성 <span class="tag">Java</span></h3>
+<div class="question">Java의 String 객체가 생성 후 내부 문자열 값을 직접 변경할 수 없는 성질을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">불변성 또는 immutable</div></details>
+<h3>Java 45. 객체 생성 <span class="tag">Java</span></h3>
+<div class="question">Person 클래스의 객체를 생성해 p 변수에 저장하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Person p = new Person();</div></details>
+<h3>Java 46. 생성자 특징 <span class="tag">Java</span></h3>
+<div class="question">클래스 이름과 같고 반환형을 쓰지 않는 초기화용 메서드를 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">생성자</div></details>
+<h3>Java 47. this 키워드 <span class="tag">Java</span></h3>
+<div class="question">현재 객체 자신을 가리키며 멤버 변수와 지역 변수를 구분할 때 쓰는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">this</div></details>
+<h3>Java 48. static 필드 <span class="tag">Java</span></h3>
+<div class="question">모든 객체가 공유하는 클래스 소속 필드를 선언할 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">static</div></details>
+<h3>Java 49. static 실행결과 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+class C {
+    static int count = 0;
+    C() { count++; }
+}
+new C();
+new C();
+System.out.println(C.count);</div>
+<details><summary>정답 보기</summary><div class="answer">2</div></details>
+<h3>Java 50. static 메서드 호출 <span class="tag">Java</span></h3>
+<div class="question">Math 클래스의 max 정적 메서드를 사용하여 3과 7 중 큰 값을 출력하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">System.out.println(Math.max(3, 7));</div></details>
+<h3>Java 51. 메서드 오버로딩 <span class="tag">Java</span></h3>
+<div class="question">같은 이름의 메서드를 매개변수 개수나 타입을 다르게 하여 여러 개 정의하는 것을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">오버로딩</div></details>
+<h3>Java 52. 메서드 오버라이딩 <span class="tag">Java</span></h3>
+<div class="question">부모 클래스의 메서드를 자식 클래스에서 재정의하는 것을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">오버라이딩</div></details>
+<h3>Java 53. 상속 키워드 <span class="tag">Java</span></h3>
+<div class="question">class Child가 Parent를 상속받도록 선언할 때 빈칸에 들어갈 키워드를 쓰시오.
+
+class Child ( ? ) Parent { }</div>
+<details><summary>정답 보기</summary><div class="answer">extends</div></details>
+<h3>Java 54. 부모 생성자 호출 <span class="tag">Java</span></h3>
+<div class="question">자식 생성자에서 부모 생성자를 명시적으로 호출할 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">super</div></details>
+<h3>Java 55. 추상 클래스 <span class="tag">Java</span></h3>
+<div class="question">객체를 직접 생성할 수 없고 추상 메서드를 가질 수 있는 클래스를 선언할 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">abstract</div></details>
+<h3>Java 56. 인터페이스 구현 <span class="tag">Java</span></h3>
+<div class="question">class MyTask가 Runnable 인터페이스를 구현할 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">implements</div></details>
+<h3>Java 57. 다형성 출력 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+class A { void run() { System.out.println(&quot;A&quot;); } }
+class B extends A { void run() { System.out.println(&quot;B&quot;); } }
+A obj = new B();
+obj.run();</div>
+<details><summary>정답 보기</summary><div class="answer">B</div></details>
+<h3>Java 58. instanceof <span class="tag">Java</span></h3>
+<div class="question">obj가 String 타입인지 검사하는 Java 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">obj instanceof String</div></details>
+<h3>Java 59. private 접근 제한 <span class="tag">Java</span></h3>
+<div class="question">같은 클래스 내부에서만 접근 가능한 접근 제한자를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">private</div></details>
+<h3>Java 60. 캡슐화 <span class="tag">Java</span></h3>
+<div class="question">필드를 private으로 두고 외부에서는 getter/setter로 접근하게 하는 객체지향 원칙을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">캡슐화</div></details>
+<h3>Java 61. final 변수 <span class="tag">Java</span></h3>
+<div class="question">final int n = 3; 이후 n = 4; 를 수행하면 어떤 문제가 발생하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">컴파일 오류</div></details>
+<h3>Java 62. final 클래스 <span class="tag">Java</span></h3>
+<div class="question">final로 선언된 클래스의 특징을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">상속할 수 없다</div></details>
+<h3>Java 63. import <span class="tag">Java</span></h3>
+<div class="question">ArrayList를 사용하기 위해 필요한 대표 import문을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">import java.util.ArrayList;</div></details>
+<h3>Java 64. package <span class="tag">Java</span></h3>
+<div class="question">소스 파일이 com.example 패키지에 속하도록 하는 선언문을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">package com.example;</div></details>
+<h3>Java 65. protected <span class="tag">Java</span></h3>
+<div class="question">protected 멤버는 같은 패키지 또는 무엇에서 접근 가능한가?</div>
+<details><summary>정답 보기</summary><div class="answer">자식 클래스</div></details>
+<h3>Java 66. enum <span class="tag">Java</span></h3>
+<div class="question">MON, TUE, WED 값을 갖는 enum Day 선언의 첫 줄을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">enum Day { MON, TUE, WED }</div></details>
+<h3>Java 67. try-catch 결과 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+try {
+    int n = 10 / 0;
+    System.out.println(&quot;A&quot;);
+} catch (ArithmeticException e) {
+    System.out.println(&quot;B&quot;);
+}</div>
+<details><summary>정답 보기</summary><div class="answer">B</div></details>
+<h3>Java 68. finally 결과 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 순서를 쓰시오.
+
+try {
+    System.out.println(&quot;try&quot;);
+} finally {
+    System.out.println(&quot;finally&quot;);
+}</div>
+<details><summary>정답 보기</summary><div class="answer">try
+finally</div></details>
+<h3>Java 69. throw <span class="tag">Java</span></h3>
+<div class="question">의도적으로 IllegalArgumentException 예외를 발생시키는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">throw new IllegalArgumentException();</div></details>
+<h3>Java 70. throws <span class="tag">Java</span></h3>
+<div class="question">메서드가 IOException을 호출자에게 던질 수 있음을 선언할 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">throws</div></details>
+<h3>Java 71. checked exception <span class="tag">Java</span></h3>
+<div class="question">IOException처럼 컴파일 시점에 처리 여부를 요구하는 예외 종류를 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">checked exception 또는 검사 예외</div></details>
+<h3>Java 72. NullPointerException <span class="tag">Java</span></h3>
+<div class="question">null인 참조 변수로 메서드나 필드에 접근할 때 발생하는 대표 예외를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">NullPointerException</div></details>
+<h3>Java 73. NumberFormatException <span class="tag">Java</span></h3>
+<div class="question">Integer.parseInt(&quot;abc&quot;) 실행 시 발생하는 대표 예외를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">NumberFormatException</div></details>
+<h3>Java 74. ArrayList add/get <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+ArrayList&lt;String&gt; list = new ArrayList&lt;&gt;();
+list.add(&quot;A&quot;);
+list.add(&quot;B&quot;);
+System.out.println(list.get(1));</div>
+<details><summary>정답 보기</summary><div class="answer">B</div></details>
+<h3>Java 75. ArrayList size <span class="tag">Java</span></h3>
+<div class="question">list에 원소가 3개 있을 때 원소 개수를 구하는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">list.size()</div></details>
+<h3>Java 76. HashMap put/get <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+HashMap&lt;String, Integer&gt; map = new HashMap&lt;&gt;();
+map.put(&quot;A&quot;, 10);
+System.out.println(map.get(&quot;A&quot;));</div>
+<details><summary>정답 보기</summary><div class="answer">10</div></details>
+<h3>Java 77. HashMap 기본값 <span class="tag">Java</span></h3>
+<div class="question">map에 없는 키 X를 조회할 때 기본값 0을 반환하는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">map.getOrDefault(&quot;X&quot;, 0)</div></details>
+<h3>Java 78. HashSet 중복 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+HashSet&lt;Integer&gt; set = new HashSet&lt;&gt;();
+set.add(1);
+set.add(1);
+set.add(2);
+System.out.println(set.size());</div>
+<details><summary>정답 보기</summary><div class="answer">2</div></details>
+<h3>Java 79. Queue poll <span class="tag">Java</span></h3>
+<div class="question">Queue에서 맨 앞 원소를 꺼내며 제거하는 메서드 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">poll</div></details>
+<h3>Java 80. Collections.sort <span class="tag">Java</span></h3>
+<div class="question">List&lt;Integer&gt; list를 오름차순 정렬하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Collections.sort(list);</div></details>
+<h3>Java 81. 제네릭 <span class="tag">Java</span></h3>
+<div class="question">문자열만 저장하는 List 변수 list를 선언하는 예를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">List&lt;String&gt; list = new ArrayList&lt;&gt;();</div></details>
+<h3>Java 82. Iterator <span class="tag">Java</span></h3>
+<div class="question">Iterator에서 다음 원소 존재 여부를 확인하는 메서드 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">hasNext</div></details>
+<h3>Java 83. 람다식 <span class="tag">Java</span></h3>
+<div class="question">두 정수 a, b를 더하는 람다식을 간단히 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">(a, b) -&gt; a + b</div></details>
+<h3>Java 84. Stream filter <span class="tag">Java</span></h3>
+<div class="question">list.stream().filter(n -&gt; n &gt; 0).count() 는 무엇을 계산하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">list에서 0보다 큰 원소의 개수</div></details>
+<h3>Java 85. Math.max <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+System.out.println(Math.max(10, 7));</div>
+<details><summary>정답 보기</summary><div class="answer">10</div></details>
+<h3>Java 86. Math.pow <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+System.out.println(Math.pow(2, 3));</div>
+<details><summary>정답 보기</summary><div class="answer">8.0</div></details>
+<h3>Java 87. Random 범위 <span class="tag">Java</span></h3>
+<div class="question">new Random().nextInt(10)이 반환할 수 있는 정수 범위를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">0 이상 10 미만</div></details>
+<h3>Java 88. parseInt <span class="tag">Java</span></h3>
+<div class="question">문자열 &quot;123&quot;을 int 123으로 변환하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Integer.parseInt(&quot;123&quot;)</div></details>
+<h3>Java 89. 오토박싱 <span class="tag">Java</span></h3>
+<div class="question">int 값이 Integer 객체로 자동 변환되는 기능을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">오토박싱</div></details>
+<h3>Java 90. String args <span class="tag">Java</span></h3>
+<div class="question">main(String[] args)의 args는 무엇을 저장하는 배열인가?</div>
+<details><summary>정답 보기</summary><div class="answer">명령행 인자</div></details>
+<h3>Java 91. Object 클래스 <span class="tag">Java</span></h3>
+<div class="question">Java의 모든 클래스가 직접 또는 간접적으로 상속받는 최상위 클래스를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Object</div></details>
+<h3>Java 92. equals와 hashCode <span class="tag">Java</span></h3>
+<div class="question">equals가 true인 두 객체가 지켜야 하는 hashCode 규칙을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">hashCode 값도 같아야 한다</div></details>
+<h3>Java 93. toString <span class="tag">Java</span></h3>
+<div class="question">객체를 문자열로 표현할 때 오버라이딩하는 Object 클래스 메서드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">toString()</div></details>
+<h3>Java 94. 기본형 == <span class="tag">Java</span></h3>
+<div class="question">int a = 3, b = 3; System.out.println(a == b); 의 출력 결과를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">true</div></details>
+<h3>Java 95. 단축 평가 <span class="tag">Java</span></h3>
+<div class="question">false &amp;&amp; someMethod()에서 someMethod()가 호출되는가?</div>
+<details><summary>정답 보기</summary><div class="answer">호출되지 않는다</div></details>
+<h3>Java 96. 비트 시프트 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+System.out.println(8 &gt;&gt; 1);</div>
+<details><summary>정답 보기</summary><div class="answer">4</div></details>
+<h3>Java 97. 중첩 반복문 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+int cnt = 0;
+for (int i = 0; i &lt; 2; i++) {
+    for (int j = 0; j &lt; 3; j++) cnt++;
+}
+System.out.println(cnt);</div>
+<details><summary>정답 보기</summary><div class="answer">6</div></details>
+<h3>Java 98. 재귀 <span class="tag">Java</span></h3>
+<div class="question">factorial(4)가 4 * 3 * 2 * 1을 반환한다면 결과는 무엇인가?</div>
+<details><summary>정답 보기</summary><div class="answer">24</div></details>
+<h3>Java 99. char 산술 <span class="tag">Java</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+char ch = 'A';
+System.out.println(ch + 1);</div>
+<details><summary>정답 보기</summary><div class="answer">66</div></details>
+<h3>Java 100. 논리합 단축 평가 <span class="tag">Java</span></h3>
+<div class="question">true || someMethod()에서 someMethod()가 호출되는가?</div>
+<details><summary>정답 보기</summary><div class="answer">호출되지 않는다</div></details>
+<h2>Python 문제 100개</h2>
+<h3>Python 1. 출력 함수 <span class="tag">Python</span></h3>
+<div class="question">화면에 Hello를 출력하는 Python 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">print(&quot;Hello&quot;)</div></details>
+<h3>Python 2. 주석 <span class="tag">Python</span></h3>
+<div class="question">Python에서 한 줄 주석을 시작하는 기호를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">#</div></details>
+<h3>Python 3. 동적 타입 <span class="tag">Python</span></h3>
+<div class="question">Python에서 변수에 값이 대입될 때 타입이 결정되는 특징을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">동적 타입 또는 동적 타이핑</div></details>
+<h3>Python 4. 타입 확인 <span class="tag">Python</span></h3>
+<div class="question">변수 x의 타입을 확인하는 함수를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">type(x)</div></details>
+<h3>Python 5. 정수 타입 <span class="tag">Python</span></h3>
+<div class="question">Python에서 정수를 나타내는 기본 타입 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">int</div></details>
+<h3>Python 6. 실수 타입 <span class="tag">Python</span></h3>
+<div class="question">Python에서 실수를 나타내는 기본 타입 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">float</div></details>
+<h3>Python 7. 문자열 타입 <span class="tag">Python</span></h3>
+<div class="question">Python에서 문자열을 나타내는 기본 타입 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">str</div></details>
+<h3>Python 8. 논리 타입 <span class="tag">Python</span></h3>
+<div class="question">Python에서 참/거짓 값을 나타내는 타입 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">bool</div></details>
+<h3>Python 9. input 반환 타입 <span class="tag">Python</span></h3>
+<div class="question">input() 함수가 반환하는 값의 타입은 무엇인가?</div>
+<details><summary>정답 보기</summary><div class="answer">str</div></details>
+<h3>Python 10. 문자열 정수 변환 <span class="tag">Python</span></h3>
+<div class="question">문자열 &quot;123&quot;을 정수 123으로 변환하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">int(&quot;123&quot;)</div></details>
+<h3>Python 11. f-string <span class="tag">Python</span></h3>
+<div class="question">name = &quot;Kim&quot;일 때 Hello Kim을 출력하는 f-string을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">print(f&quot;Hello {name}&quot;)</div></details>
+<h3>Python 12. 거듭제곱 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(2 ** 5)</div>
+<details><summary>정답 보기</summary><div class="answer">32</div></details>
+<h3>Python 13. 몫 연산 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(7 // 2)</div>
+<details><summary>정답 보기</summary><div class="answer">3</div></details>
+<h3>Python 14. 나머지 연산 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(17 % 5)</div>
+<details><summary>정답 보기</summary><div class="answer">2</div></details>
+<h3>Python 15. 연산 우선순위 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(2 + 3 * 4)</div>
+<details><summary>정답 보기</summary><div class="answer">14</div></details>
+<h3>Python 16. 비교 연산 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(3 &lt; 5 and 10 &gt; 7)</div>
+<details><summary>정답 보기</summary><div class="answer">True</div></details>
+<h3>Python 17. 논리 부정 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(not False)</div>
+<details><summary>정답 보기</summary><div class="answer">True</div></details>
+<h3>Python 18. if elif else <span class="tag">Python</span></h3>
+<div class="question">score가 90 이상이면 A, 80 이상이면 B, 그 외에는 C를 출력하는 조건문의 핵심 키워드 3개를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">if, elif, else</div></details>
+<h3>Python 19. for range <span class="tag">Python</span></h3>
+<div class="question">0부터 4까지 출력하는 반복문의 range 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">range(5)</div></details>
+<h3>Python 20. range 시작 끝 <span class="tag">Python</span></h3>
+<div class="question">2, 3, 4, 5를 생성하는 range 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">range(2, 6)</div></details>
+<h3>Python 21. range 간격 <span class="tag">Python</span></h3>
+<div class="question">1, 3, 5, 7을 생성하는 range 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">range(1, 8, 2)</div></details>
+<h3>Python 22. while 실행결과 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+n = 1
+while n &lt; 8:
+    n *= 2
+print(n)</div>
+<details><summary>정답 보기</summary><div class="answer">8</div></details>
+<h3>Python 23. break <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i, end=&quot;&quot;)</div>
+<details><summary>정답 보기</summary><div class="answer">12</div></details>
+<h3>Python 24. continue <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+for i in range(1, 6):
+    if i % 2 == 0:
+        continue
+    print(i, end=&quot;&quot;)</div>
+<details><summary>정답 보기</summary><div class="answer">135</div></details>
+<h3>Python 25. pass <span class="tag">Python</span></h3>
+<div class="question">문법상 블록이 필요하지만 아무 동작도 하지 않을 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">pass</div></details>
+<h3>Python 26. 리스트 생성 <span class="tag">Python</span></h3>
+<div class="question">1, 2, 3을 원소로 갖는 리스트 a를 만드는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a = [1, 2, 3]</div></details>
+<h3>Python 27. 리스트 인덱싱 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+a = [10, 20, 30]
+print(a[1])</div>
+<details><summary>정답 보기</summary><div class="answer">20</div></details>
+<h3>Python 28. 음수 인덱스 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+a = [10, 20, 30]
+print(a[-1])</div>
+<details><summary>정답 보기</summary><div class="answer">30</div></details>
+<h3>Python 29. 슬라이싱 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+a = [1, 2, 3, 4, 5]
+print(a[1:4])</div>
+<details><summary>정답 보기</summary><div class="answer">[2, 3, 4]</div></details>
+<h3>Python 30. 역순 슬라이싱 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+s = &quot;abcde&quot;
+print(s[::-1])</div>
+<details><summary>정답 보기</summary><div class="answer">edcba</div></details>
+<h3>Python 31. append <span class="tag">Python</span></h3>
+<div class="question">리스트 a 끝에 값 10을 추가하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a.append(10)</div></details>
+<h3>Python 32. extend <span class="tag">Python</span></h3>
+<div class="question">리스트 a 끝에 [3, 4]의 원소들을 이어 붙이는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a.extend([3, 4])</div></details>
+<h3>Python 33. insert <span class="tag">Python</span></h3>
+<div class="question">리스트 a의 0번 위치에 &quot;x&quot;를 삽입하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a.insert(0, &quot;x&quot;)</div></details>
+<h3>Python 34. pop <span class="tag">Python</span></h3>
+<div class="question">리스트 a의 마지막 원소를 꺼내며 제거하는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a.pop()</div></details>
+<h3>Python 35. remove <span class="tag">Python</span></h3>
+<div class="question">리스트 a에서 값 3을 찾아 제거하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a.remove(3)</div></details>
+<h3>Python 36. sort와 sorted <span class="tag">Python</span></h3>
+<div class="question">원본 리스트를 직접 정렬하는 메서드와 새 정렬 리스트를 반환하는 함수를 각각 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sort(), sorted()</div></details>
+<h3>Python 37. 리스트 컴프리헨션 <span class="tag">Python</span></h3>
+<div class="question">1부터 5까지의 숫자 중 짝수만 제곱한 리스트를 만드는 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">[x * x for x in range(1, 6) if x % 2 == 0]</div></details>
+<h3>Python 38. enumerate <span class="tag">Python</span></h3>
+<div class="question">반복문에서 인덱스와 값을 함께 얻을 때 사용하는 함수를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">enumerate()</div></details>
+<h3>Python 39. zip <span class="tag">Python</span></h3>
+<div class="question">두 리스트의 같은 위치 원소를 묶어 반복할 때 사용하는 함수를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">zip()</div></details>
+<h3>Python 40. len <span class="tag">Python</span></h3>
+<div class="question">문자열이나 리스트의 길이를 구하는 함수를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">len()</div></details>
+<h3>Python 41. sum <span class="tag">Python</span></h3>
+<div class="question">리스트 nums의 전체 합을 구하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">sum(nums)</div></details>
+<h3>Python 42. min max <span class="tag">Python</span></h3>
+<div class="question">리스트 nums의 최솟값과 최댓값을 구하는 함수를 각각 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">min(nums), max(nums)</div></details>
+<h3>Python 43. 튜플 생성 <span class="tag">Python</span></h3>
+<div class="question">값 1, 2, 3을 갖는 튜플 t를 생성하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">t = (1, 2, 3)</div></details>
+<h3>Python 44. 튜플 불변성 <span class="tag">Python</span></h3>
+<div class="question">튜플은 생성 후 원소 값을 바꿀 수 있는가?</div>
+<details><summary>정답 보기</summary><div class="answer">바꿀 수 없다</div></details>
+<h3>Python 45. 셋 중복 제거 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+s = {1, 1, 2, 3}
+print(len(s))</div>
+<details><summary>정답 보기</summary><div class="answer">3</div></details>
+<h3>Python 46. 셋 교집합 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+A = {1, 2, 3}
+B = {3, 4, 5}
+print(A &amp; B)</div>
+<details><summary>정답 보기</summary><div class="answer">{3}</div></details>
+<h3>Python 47. 셋 합집합 <span class="tag">Python</span></h3>
+<div class="question">두 집합 A, B의 합집합 연산자를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">A | B</div></details>
+<h3>Python 48. 셋 차집합 <span class="tag">Python</span></h3>
+<div class="question">두 집합 A, B에서 A에는 있고 B에는 없는 원소를 구하는 연산식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">A - B</div></details>
+<h3>Python 49. 딕셔너리 생성 <span class="tag">Python</span></h3>
+<div class="question">name은 Kim, score는 90을 저장하는 딕셔너리 d를 생성하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d = {&quot;name&quot;: &quot;Kim&quot;, &quot;score&quot;: 90}</div></details>
+<h3>Python 50. 딕셔너리 값 조회 <span class="tag">Python</span></h3>
+<div class="question">딕셔너리 d에서 키 &quot;score&quot;의 값을 조회하는 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d[&quot;score&quot;]</div></details>
+<h3>Python 51. dict get 기본값 <span class="tag">Python</span></h3>
+<div class="question">딕셔너리 d에 키 &quot;age&quot;가 없으면 0을 반환하도록 조회하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d.get(&quot;age&quot;, 0)</div></details>
+<h3>Python 52. dict keys <span class="tag">Python</span></h3>
+<div class="question">딕셔너리 d의 키 목록을 얻는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d.keys()</div></details>
+<h3>Python 53. dict values <span class="tag">Python</span></h3>
+<div class="question">딕셔너리 d의 값 목록을 얻는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d.values()</div></details>
+<h3>Python 54. dict items <span class="tag">Python</span></h3>
+<div class="question">딕셔너리 d의 key, value 쌍을 반복할 때 사용하는 메서드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d.items()</div></details>
+<h3>Python 55. dict in <span class="tag">Python</span></h3>
+<div class="question">&quot;name&quot; in d 는 딕셔너리의 무엇을 검사하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">키 존재 여부</div></details>
+<h3>Python 56. 함수 정의 <span class="tag">Python</span></h3>
+<div class="question">두 수 a, b를 더해 반환하는 함수 add를 정의하시오.</div>
+<details><summary>정답 보기</summary><div class="answer">def add(a, b):
+    return a + b</div></details>
+<h3>Python 57. 기본 인자 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+def f(a, b=3):
+    return a * b
+print(f(4))</div>
+<details><summary>정답 보기</summary><div class="answer">12</div></details>
+<h3>Python 58. 키워드 인자 <span class="tag">Python</span></h3>
+<div class="question">함수 func(a, b)를 호출할 때 b=2, a=1처럼 이름을 지정해 전달하는 방식을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">키워드 인자</div></details>
+<h3>Python 59. *args <span class="tag">Python</span></h3>
+<div class="question">개수가 정해지지 않은 위치 인자를 튜플로 받는 매개변수 표현을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">*args</div></details>
+<h3>Python 60. **kwargs <span class="tag">Python</span></h3>
+<div class="question">개수가 정해지지 않은 키워드 인자를 딕셔너리로 받는 매개변수 표현을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">**kwargs</div></details>
+<h3>Python 61. 여러 값 반환 <span class="tag">Python</span></h3>
+<div class="question">Python 함수에서 return a, b를 하면 실제로 어떤 타입으로 묶여 반환되는가?</div>
+<details><summary>정답 보기</summary><div class="answer">tuple</div></details>
+<h3>Python 62. lambda <span class="tag">Python</span></h3>
+<div class="question">x를 받아 x * 2를 반환하는 람다식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">lambda x: x * 2</div></details>
+<h3>Python 63. map <span class="tag">Python</span></h3>
+<div class="question">문자열 리스트 arr의 각 값을 정수로 변환하는 map 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">map(int, arr)</div></details>
+<h3>Python 64. filter <span class="tag">Python</span></h3>
+<div class="question">nums에서 0보다 큰 값만 걸러내는 filter 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">filter(lambda x: x &gt; 0, nums)</div></details>
+<h3>Python 65. all any <span class="tag">Python</span></h3>
+<div class="question">모든 값이 참인지 검사하는 함수와 하나라도 참인지 검사하는 함수를 각각 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">all(), any()</div></details>
+<h3>Python 66. 문자열 upper <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(&quot;python&quot;.upper())</div>
+<details><summary>정답 보기</summary><div class="answer">PYTHON</div></details>
+<h3>Python 67. 문자열 split <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(&quot;A,B,C&quot;.split(&quot;,&quot;))</div>
+<details><summary>정답 보기</summary><div class="answer">['A', 'B', 'C']</div></details>
+<h3>Python 68. 문자열 join <span class="tag">Python</span></h3>
+<div class="question">리스트 ['A', 'B', 'C']를 콤마로 연결해 문자열로 만드는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">&quot;,&quot;.join(['A', 'B', 'C'])</div></details>
+<h3>Python 69. 문자열 strip <span class="tag">Python</span></h3>
+<div class="question">문자열 s의 양쪽 공백을 제거하는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">s.strip()</div></details>
+<h3>Python 70. 문자열 find <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+print(&quot;banana&quot;.find(&quot;na&quot;))</div>
+<details><summary>정답 보기</summary><div class="answer">2</div></details>
+<h3>Python 71. 파일 읽기 <span class="tag">Python</span></h3>
+<div class="question">text.txt 파일을 읽기 모드로 여는 with문 첫 줄을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">with open(&quot;text.txt&quot;, &quot;r&quot;) as f:</div></details>
+<h3>Python 72. 파일 쓰기 <span class="tag">Python</span></h3>
+<div class="question">out.txt 파일을 쓰기 모드로 여는 with문 첫 줄을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">with open(&quot;out.txt&quot;, &quot;w&quot;) as f:</div></details>
+<h3>Python 73. readline <span class="tag">Python</span></h3>
+<div class="question">파일 객체 f에서 한 줄만 읽는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">f.readline()</div></details>
+<h3>Python 74. readlines <span class="tag">Python</span></h3>
+<div class="question">파일 객체 f의 모든 줄을 리스트로 읽는 메서드 호출을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">f.readlines()</div></details>
+<h3>Python 75. 예외 처리 <span class="tag">Python</span></h3>
+<div class="question">예외 처리를 시작하는 키워드와 예외를 잡는 키워드를 각각 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">try, except</div></details>
+<h3>Python 76. finally <span class="tag">Python</span></h3>
+<div class="question">예외 발생 여부와 관계없이 실행되는 블록 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">finally</div></details>
+<h3>Python 77. raise <span class="tag">Python</span></h3>
+<div class="question">의도적으로 예외를 발생시킬 때 사용하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">raise</div></details>
+<h3>Python 78. ZeroDivisionError <span class="tag">Python</span></h3>
+<div class="question">10 / 0 실행 시 발생하는 대표 예외를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ZeroDivisionError</div></details>
+<h3>Python 79. IndexError <span class="tag">Python</span></h3>
+<div class="question">리스트 범위를 벗어난 인덱스에 접근할 때 발생하는 대표 예외를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">IndexError</div></details>
+<h3>Python 80. KeyError <span class="tag">Python</span></h3>
+<div class="question">딕셔너리에 없는 키를 d[&quot;x&quot;]처럼 직접 접근할 때 발생하는 대표 예외를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">KeyError</div></details>
+<h3>Python 81. 모듈 import <span class="tag">Python</span></h3>
+<div class="question">math 모듈을 가져오는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">import math</div></details>
+<h3>Python 82. 별칭 import <span class="tag">Python</span></h3>
+<div class="question">numpy를 np라는 별칭으로 가져오는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">import numpy as np</div></details>
+<h3>Python 83. math.sqrt <span class="tag">Python</span></h3>
+<div class="question">math 모듈을 사용해 16의 제곱근을 구하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">math.sqrt(16)</div></details>
+<h3>Python 84. random 범위 <span class="tag">Python</span></h3>
+<div class="question">random.randint(1, 6)은 어떤 범위의 정수를 반환할 수 있는가?</div>
+<details><summary>정답 보기</summary><div class="answer">1 이상 6 이하</div></details>
+<h3>Python 85. 클래스 정의 <span class="tag">Python</span></h3>
+<div class="question">Person 클래스를 정의하는 첫 줄을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">class Person:</div></details>
+<h3>Python 86. __init__ <span class="tag">Python</span></h3>
+<div class="question">객체 생성 시 자동 호출되는 Python 초기화 메서드 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">__init__</div></details>
+<h3>Python 87. self <span class="tag">Python</span></h3>
+<div class="question">인스턴스 메서드에서 현재 객체를 가리키는 첫 번째 매개변수로 관례적으로 사용하는 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">self</div></details>
+<h3>Python 88. 인스턴스 생성 <span class="tag">Python</span></h3>
+<div class="question">Person 클래스의 객체를 생성해 p에 저장하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">p = Person()</div></details>
+<h3>Python 89. 상속 <span class="tag">Python</span></h3>
+<div class="question">Student 클래스가 Person 클래스를 상속받도록 선언하는 첫 줄을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">class Student(Person):</div></details>
+<h3>Python 90. super <span class="tag">Python</span></h3>
+<div class="question">자식 클래스에서 부모 클래스의 메서드를 호출할 때 사용하는 함수 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">super()</div></details>
+<h3>Python 91. __str__ <span class="tag">Python</span></h3>
+<div class="question">객체를 print할 때 보여줄 문자열을 정의하기 위해 오버라이딩하는 메서드 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">__str__</div></details>
+<h3>Python 92. is와 == <span class="tag">Python</span></h3>
+<div class="question">Python에서 ==는 값 비교이다. is는 무엇을 비교하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">객체의 동일성 또는 같은 객체인지 여부</div></details>
+<h3>Python 93. None 비교 <span class="tag">Python</span></h3>
+<div class="question">변수 x가 None인지 검사하는 권장 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">x is None</div></details>
+<h3>Python 94. 얕은 복사 <span class="tag">Python</span></h3>
+<div class="question">리스트 a를 얕게 복사하는 슬라이싱 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">a[:]</div></details>
+<h3>Python 95. 모듈 직접 실행 조건 <span class="tag">Python</span></h3>
+<div class="question">파일이 직접 실행될 때만 특정 코드를 실행하도록 하는 조건문을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">if __name__ == &quot;__main__&quot;:</div></details>
+<h3>Python 96. 리스트 언패킹 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+a, b = [10, 20]
+print(a + b)</div>
+<details><summary>정답 보기</summary><div class="answer">30</div></details>
+<h3>Python 97. 딕셔너리 업데이트 <span class="tag">Python</span></h3>
+<div class="question">딕셔너리 d에 키 &quot;age&quot;, 값 20을 추가하거나 수정하는 코드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">d[&quot;age&quot;] = 20</div></details>
+<h3>Python 98. 문자열 포함 검사 <span class="tag">Python</span></h3>
+<div class="question">문자열 s에 &quot;py&quot;가 포함되어 있는지 검사하는 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">&quot;py&quot; in s</div></details>
+<h3>Python 99. 리스트 길이 반복 <span class="tag">Python</span></h3>
+<div class="question">리스트 arr의 인덱스를 0부터 끝까지 반복할 때 사용할 수 있는 range 표현식을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">range(len(arr))</div></details>
+<h3>Python 100. 복합 대입 <span class="tag">Python</span></h3>
+<div class="question">다음 코드의 출력 결과를 쓰시오.
+
+n = 5
+n += 3
+n *= 2
+print(n)</div>
+<details><summary>정답 보기</summary><div class="answer">16</div></details>
+<h2>SQL 문제 100개</h2>
+<h3>SQL 1. SELECT <span class="tag">SQL</span></h3>
+<div class="question">테이블에서 데이터를 조회하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT</div></details>
+<h3>SQL 2. INSERT <span class="tag">SQL</span></h3>
+<div class="question">테이블에 새 행을 추가하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">INSERT</div></details>
+<h3>SQL 3. UPDATE <span class="tag">SQL</span></h3>
+<div class="question">테이블의 기존 행 값을 수정하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">UPDATE</div></details>
+<h3>SQL 4. DELETE <span class="tag">SQL</span></h3>
+<div class="question">테이블의 행을 삭제하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DELETE</div></details>
+<h3>SQL 5. CREATE TABLE <span class="tag">SQL</span></h3>
+<div class="question">새 테이블을 생성하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">CREATE TABLE</div></details>
+<h3>SQL 6. ALTER TABLE <span class="tag">SQL</span></h3>
+<div class="question">기존 테이블 구조를 변경하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ALTER TABLE</div></details>
+<h3>SQL 7. DROP TABLE <span class="tag">SQL</span></h3>
+<div class="question">테이블 자체를 삭제하는 SQL 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DROP TABLE</div></details>
+<h3>SQL 8. TRUNCATE <span class="tag">SQL</span></h3>
+<div class="question">테이블 구조는 유지하고 모든 데이터를 빠르게 삭제하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">TRUNCATE</div></details>
+<h3>SQL 9. WHERE <span class="tag">SQL</span></h3>
+<div class="question">행을 필터링하는 조건절 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">WHERE</div></details>
+<h3>SQL 10. ORDER BY <span class="tag">SQL</span></h3>
+<div class="question">조회 결과를 정렬하는 절을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ORDER BY</div></details>
+<h3>SQL 11. ASC DESC <span class="tag">SQL</span></h3>
+<div class="question">오름차순과 내림차순 정렬 키워드를 각각 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ASC, DESC</div></details>
+<h3>SQL 12. DISTINCT <span class="tag">SQL</span></h3>
+<div class="question">중복된 값을 제거하고 조회하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DISTINCT</div></details>
+<h3>SQL 13. AS <span class="tag">SQL</span></h3>
+<div class="question">조회 결과 컬럼이나 테이블에 별칭을 부여하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">AS</div></details>
+<h3>SQL 14. NULL 비교 <span class="tag">SQL</span></h3>
+<div class="question">PHONE이 NULL인 행을 찾는 조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">PHONE IS NULL</div></details>
+<h3>SQL 15. NOT NULL 비교 <span class="tag">SQL</span></h3>
+<div class="question">PHONE이 NULL이 아닌 행을 찾는 조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">PHONE IS NOT NULL</div></details>
+<h3>SQL 16. LIKE <span class="tag">SQL</span></h3>
+<div class="question">NAME이 K로 시작하는 행을 찾는 조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">NAME LIKE 'K%'</div></details>
+<h3>SQL 17. 와일드카드 % <span class="tag">SQL</span></h3>
+<div class="question">LIKE에서 0개 이상의 임의 문자열을 의미하는 와일드카드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">%</div></details>
+<h3>SQL 18. 와일드카드 _ <span class="tag">SQL</span></h3>
+<div class="question">LIKE에서 임의의 한 글자를 의미하는 와일드카드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">_</div></details>
+<h3>SQL 19. BETWEEN <span class="tag">SQL</span></h3>
+<div class="question">SCORE가 80 이상 90 이하인 조건을 BETWEEN으로 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SCORE BETWEEN 80 AND 90</div></details>
+<h3>SQL 20. IN <span class="tag">SQL</span></h3>
+<div class="question">DEPT가 IT 또는 HR인 조건을 IN으로 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DEPT IN ('IT', 'HR')</div></details>
+<h3>SQL 21. NOT IN <span class="tag">SQL</span></h3>
+<div class="question">GRADE가 A와 B가 아닌 조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">GRADE NOT IN ('A', 'B')</div></details>
+<h3>SQL 22. AND OR <span class="tag">SQL</span></h3>
+<div class="question">나이가 20 이상이고 부서가 IT인 조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">AGE &gt;= 20 AND DEPT = 'IT'</div></details>
+<h3>SQL 23. COUNT 전체 <span class="tag">SQL</span></h3>
+<div class="question">EMP 테이블의 전체 행 수를 구하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT COUNT(*) FROM EMP;</div></details>
+<h3>SQL 24. SUM <span class="tag">SQL</span></h3>
+<div class="question">SALES 테이블의 AMOUNT 합계를 구하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT SUM(AMOUNT) FROM SALES;</div></details>
+<h3>SQL 25. AVG <span class="tag">SQL</span></h3>
+<div class="question">SCORE 테이블의 POINT 평균을 구하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT AVG(POINT) FROM SCORE;</div></details>
+<h3>SQL 26. MAX <span class="tag">SQL</span></h3>
+<div class="question">PRODUCT 테이블의 PRICE 최댓값을 구하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT MAX(PRICE) FROM PRODUCT;</div></details>
+<h3>SQL 27. MIN <span class="tag">SQL</span></h3>
+<div class="question">PRODUCT 테이블의 PRICE 최솟값을 구하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT MIN(PRICE) FROM PRODUCT;</div></details>
+<h3>SQL 28. GROUP BY <span class="tag">SQL</span></h3>
+<div class="question">부서별 인원 수를 구하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SELECT DEPT, COUNT(*) FROM EMP GROUP BY DEPT;</div></details>
+<h3>SQL 29. HAVING <span class="tag">SQL</span></h3>
+<div class="question">부서별 인원 수가 2명 이상인 부서만 조회하는 SQL의 핵심 조건절을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">HAVING COUNT(*) &gt;= 2</div></details>
+<h3>SQL 30. WHERE vs HAVING <span class="tag">SQL</span></h3>
+<div class="question">집계 전 개별 행 조건은 WHERE와 HAVING 중 무엇에 작성하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">WHERE</div></details>
+<h3>SQL 31. INNER JOIN <span class="tag">SQL</span></h3>
+<div class="question">두 테이블에서 조인 조건이 일치하는 행만 조회하는 조인 종류를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">INNER JOIN</div></details>
+<h3>SQL 32. LEFT JOIN <span class="tag">SQL</span></h3>
+<div class="question">왼쪽 테이블의 모든 행을 유지하는 외부 조인 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">LEFT JOIN</div></details>
+<h3>SQL 33. RIGHT JOIN <span class="tag">SQL</span></h3>
+<div class="question">오른쪽 테이블의 모든 행을 유지하는 외부 조인 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">RIGHT JOIN</div></details>
+<h3>SQL 34. FULL OUTER JOIN <span class="tag">SQL</span></h3>
+<div class="question">양쪽 테이블의 불일치 행까지 모두 유지하는 외부 조인을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">FULL OUTER JOIN</div></details>
+<h3>SQL 35. CROSS JOIN <span class="tag">SQL</span></h3>
+<div class="question">두 테이블의 가능한 모든 조합을 만드는 조인 종류를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">CROSS JOIN</div></details>
+<h3>SQL 36. JOIN ON <span class="tag">SQL</span></h3>
+<div class="question">EMP의 DEPT_ID와 DEPT의 ID를 기준으로 조인하는 ON 조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ON EMP.DEPT_ID = DEPT.ID</div></details>
+<h3>SQL 37. 서브쿼리 IN <span class="tag">SQL</span></h3>
+<div class="question">EMP에서 DEPT_ID가 DEPT 테이블의 ID 목록에 포함되는 조건을 IN 서브쿼리로 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DEPT_ID IN (SELECT ID FROM DEPT)</div></details>
+<h3>SQL 38. EXISTS <span class="tag">SQL</span></h3>
+<div class="question">서브쿼리 결과 행이 존재하는지 검사하는 연산자를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">EXISTS</div></details>
+<h3>SQL 39. UNION <span class="tag">SQL</span></h3>
+<div class="question">두 SELECT 결과를 합치되 중복을 제거하는 집합 연산자를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">UNION</div></details>
+<h3>SQL 40. UNION ALL <span class="tag">SQL</span></h3>
+<div class="question">두 SELECT 결과를 합치고 중복도 유지하는 집합 연산자를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">UNION ALL</div></details>
+<h3>SQL 41. INTERSECT <span class="tag">SQL</span></h3>
+<div class="question">두 SELECT 결과의 공통 행만 반환하는 집합 연산자를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">INTERSECT</div></details>
+<h3>SQL 42. 컬럼 추가 <span class="tag">SQL</span></h3>
+<div class="question">EMP 테이블에 EMAIL VARCHAR(100) 컬럼을 추가하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ALTER TABLE EMP ADD EMAIL VARCHAR(100);</div></details>
+<h3>SQL 43. 컬럼 삭제 <span class="tag">SQL</span></h3>
+<div class="question">EMP 테이블에서 EMAIL 컬럼을 삭제하는 SQL 형태를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ALTER TABLE EMP DROP COLUMN EMAIL;</div></details>
+<h3>SQL 44. 테이블 생성 <span class="tag">SQL</span></h3>
+<div class="question">ID 정수, NAME 문자열 컬럼을 갖는 MEMBER 테이블 생성문의 예를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">CREATE TABLE MEMBER (ID INT, NAME VARCHAR(50));</div></details>
+<h3>SQL 45. PRIMARY KEY <span class="tag">SQL</span></h3>
+<div class="question">테이블에서 각 행을 유일하게 식별하는 제약조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">PRIMARY KEY</div></details>
+<h3>SQL 46. FOREIGN KEY <span class="tag">SQL</span></h3>
+<div class="question">다른 테이블의 기본키를 참조하는 제약조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">FOREIGN KEY</div></details>
+<h3>SQL 47. UNIQUE <span class="tag">SQL</span></h3>
+<div class="question">중복 값을 허용하지 않는 제약조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">UNIQUE</div></details>
+<h3>SQL 48. NOT NULL <span class="tag">SQL</span></h3>
+<div class="question">NULL 값을 허용하지 않는 제약조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">NOT NULL</div></details>
+<h3>SQL 49. CHECK <span class="tag">SQL</span></h3>
+<div class="question">값이 특정 조건을 만족하도록 제한하는 제약조건을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">CHECK</div></details>
+<h3>SQL 50. DEFAULT <span class="tag">SQL</span></h3>
+<div class="question">값을 입력하지 않았을 때 기본값을 지정하는 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DEFAULT</div></details>
+<h3>SQL 51. INSERT 문 <span class="tag">SQL</span></h3>
+<div class="question">MEMBER(ID, NAME)에 1, Kim을 추가하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">INSERT INTO MEMBER (ID, NAME) VALUES (1, 'Kim');</div></details>
+<h3>SQL 52. UPDATE 문 <span class="tag">SQL</span></h3>
+<div class="question">MEMBER에서 ID가 1인 행의 NAME을 Lee로 수정하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">UPDATE MEMBER SET NAME = 'Lee' WHERE ID = 1;</div></details>
+<h3>SQL 53. DELETE 문 <span class="tag">SQL</span></h3>
+<div class="question">MEMBER에서 ID가 1인 행을 삭제하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">DELETE FROM MEMBER WHERE ID = 1;</div></details>
+<h3>SQL 54. DELETE 주의 <span class="tag">SQL</span></h3>
+<div class="question">DELETE FROM MEMBER; 를 WHERE 없이 실행하면 어떤 결과가 발생하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">MEMBER 테이블의 모든 행이 삭제된다</div></details>
+<h3>SQL 55. COMMIT <span class="tag">SQL</span></h3>
+<div class="question">트랜잭션 변경 내용을 확정하는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">COMMIT</div></details>
+<h3>SQL 56. ROLLBACK <span class="tag">SQL</span></h3>
+<div class="question">트랜잭션 변경 내용을 취소하고 이전 상태로 되돌리는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ROLLBACK</div></details>
+<h3>SQL 57. SAVEPOINT <span class="tag">SQL</span></h3>
+<div class="question">트랜잭션 중간 저장점을 만드는 명령어를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SAVEPOINT</div></details>
+<h3>SQL 58. GRANT <span class="tag">SQL</span></h3>
+<div class="question">USER1에게 EMP 테이블 조회 권한을 부여하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">GRANT SELECT ON EMP TO USER1;</div></details>
+<h3>SQL 59. REVOKE <span class="tag">SQL</span></h3>
+<div class="question">USER1에게 부여한 EMP 조회 권한을 회수하는 SQL을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">REVOKE SELECT ON EMP FROM USER1;</div></details>
+<h3>SQL 60. DDL <span class="tag">SQL</span></h3>
+<div class="question">CREATE, ALTER, DROP은 SQL 분류상 무엇에 해당하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">DDL</div></details>
+<h3>SQL 61. DML <span class="tag">SQL</span></h3>
+<div class="question">SELECT, INSERT, UPDATE, DELETE는 SQL 분류상 무엇에 해당하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">DML</div></details>
+<h3>SQL 62. DCL <span class="tag">SQL</span></h3>
+<div class="question">GRANT, REVOKE는 SQL 분류상 무엇에 해당하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">DCL</div></details>
+<h3>SQL 63. TCL <span class="tag">SQL</span></h3>
+<div class="question">COMMIT, ROLLBACK은 SQL 분류상 무엇에 해당하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">TCL</div></details>
+<h3>SQL 64. COUNT NULL <span class="tag">SQL</span></h3>
+<div class="question">COUNT(컬럼명)은 NULL 값을 개수에 포함하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">포함하지 않는다</div></details>
+<h3>SQL 65. COUNT 별표 <span class="tag">SQL</span></h3>
+<div class="question">COUNT(*)는 NULL 포함 여부와 관계없이 무엇을 세는가?</div>
+<details><summary>정답 보기</summary><div class="answer">행의 개수</div></details>
+<h3>SQL 66. COALESCE <span class="tag">SQL</span></h3>
+<div class="question">NULL이면 대체값을 반환할 때 많이 사용하는 함수 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">COALESCE</div></details>
+<h3>SQL 67. CASE WHEN <span class="tag">SQL</span></h3>
+<div class="question">조건에 따라 다른 값을 반환하는 SQL 표현식의 시작 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">CASE WHEN</div></details>
+<h3>SQL 68. 문자 연결 <span class="tag">SQL</span></h3>
+<div class="question">표준 SQL에서 문자열을 연결하는 연산자 예를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">||</div></details>
+<h3>SQL 69. SUBSTRING <span class="tag">SQL</span></h3>
+<div class="question">문자열의 일부를 추출하는 대표 함수 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">SUBSTRING</div></details>
+<h3>SQL 70. UPPER LOWER <span class="tag">SQL</span></h3>
+<div class="question">문자열을 대문자와 소문자로 변환하는 함수 이름을 각각 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">UPPER, LOWER</div></details>
+<h3>SQL 71. ROUND <span class="tag">SQL</span></h3>
+<div class="question">숫자를 반올림하는 대표 SQL 함수 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ROUND</div></details>
+<h3>SQL 72. 현재 날짜 <span class="tag">SQL</span></h3>
+<div class="question">현재 날짜 또는 시간을 구하는 대표 SQL 함수/키워드 하나를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">CURRENT_DATE 또는 CURRENT_TIMESTAMP</div></details>
+<h3>SQL 73. 별칭 실행결과 <span class="tag">SQL</span></h3>
+<div class="question">다음 SQL의 결과 컬럼명은 무엇인가?
+
+SELECT NAME AS USER_NAME FROM MEMBER;</div>
+<details><summary>정답 보기</summary><div class="answer">USER_NAME</div></details>
+<h3>SQL 74. ORDER BY 결과 <span class="tag">SQL</span></h3>
+<div class="question">다음 테이블 SCORE(ID, POINT)가 (1,80), (2,90), (3,70)일 때 결과 ID 순서를 쓰시오.
+
+SELECT ID FROM SCORE ORDER BY POINT DESC;</div>
+<details><summary>정답 보기</summary><div class="answer">2, 1, 3</div></details>
+<h3>SQL 75. WHERE 결과 <span class="tag">SQL</span></h3>
+<div class="question">EMP(ID, DEPT)가 (1,'IT'), (2,'HR'), (3,'IT')일 때 다음 SQL 결과 ID를 쓰시오.
+
+SELECT ID FROM EMP WHERE DEPT = 'IT';</div>
+<details><summary>정답 보기</summary><div class="answer">1, 3</div></details>
+<h3>SQL 76. SUM 결과 <span class="tag">SQL</span></h3>
+<div class="question">SALES(AMOUNT)가 100, 200, 300일 때 다음 SQL 결과를 쓰시오.
+
+SELECT SUM(AMOUNT) FROM SALES;</div>
+<details><summary>정답 보기</summary><div class="answer">600</div></details>
+<h3>SQL 77. AVG 결과 <span class="tag">SQL</span></h3>
+<div class="question">SCORE(POINT)가 80, 90, 100일 때 다음 SQL 결과를 쓰시오.
+
+SELECT AVG(POINT) FROM SCORE;</div>
+<details><summary>정답 보기</summary><div class="answer">90</div></details>
+<h3>SQL 78. GROUP BY 결과 <span class="tag">SQL</span></h3>
+<div class="question">ORDERS(CATEGORY, PRICE)가 ('A',100), ('A',200), ('B',50)일 때 결과를 쓰시오.
+
+SELECT CATEGORY, SUM(PRICE) FROM ORDERS GROUP BY CATEGORY;</div>
+<details><summary>정답 보기</summary><div class="answer">A 300
+B 50</div></details>
+<h3>SQL 79. HAVING 결과 <span class="tag">SQL</span></h3>
+<div class="question">ORDERS(CATEGORY, PRICE)가 ('A',100), ('A',200), ('B',50)일 때 다음 SQL 결과 CATEGORY를 쓰시오.
+
+SELECT CATEGORY FROM ORDERS GROUP BY CATEGORY HAVING SUM(PRICE) &gt;= 200;</div>
+<details><summary>정답 보기</summary><div class="answer">A</div></details>
+<h3>SQL 80. INNER JOIN 결과 <span class="tag">SQL</span></h3>
+<div class="question">A(ID, NAME)가 (1,'Kim'), (2,'Lee')이고 B(ID, SCORE)가 (1,90), (3,80)일 때 INNER JOIN 결과 ID를 쓰시오.
+
+SELECT A.ID FROM A INNER JOIN B ON A.ID = B.ID;</div>
+<details><summary>정답 보기</summary><div class="answer">1</div></details>
+<h3>SQL 81. LEFT JOIN NULL <span class="tag">SQL</span></h3>
+<div class="question">A(ID)가 1,2이고 B(ID)가 1뿐일 때 A LEFT JOIN B 결과에서 A.ID=2 행의 B.ID 값은 무엇인가?</div>
+<details><summary>정답 보기</summary><div class="answer">NULL</div></details>
+<h3>SQL 82. IN 결과 <span class="tag">SQL</span></h3>
+<div class="question">T(ID)가 1,2,3일 때 다음 SQL 결과 ID를 쓰시오.
+
+SELECT ID FROM T WHERE ID IN (1, 3);</div>
+<details><summary>정답 보기</summary><div class="answer">1, 3</div></details>
+<h3>SQL 83. BETWEEN 포함 <span class="tag">SQL</span></h3>
+<div class="question">BETWEEN 10 AND 20 조건은 10과 20을 포함하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">포함한다</div></details>
+<h3>SQL 84. LIKE 결과 <span class="tag">SQL</span></h3>
+<div class="question">NAME 값이 Kim, Lee, Kang일 때 NAME LIKE 'K%' 결과 이름을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">Kim, Kang</div></details>
+<h3>SQL 85. NULL 연산 <span class="tag">SQL</span></h3>
+<div class="question">SQL에서 NULL = NULL 비교 결과는 true인가?</div>
+<details><summary>정답 보기</summary><div class="answer">true가 아니다. UNKNOWN으로 평가된다</div></details>
+<h3>SQL 86. 정규화 목적 <span class="tag">SQL</span></h3>
+<div class="question">데이터 중복을 줄이고 이상 현상을 방지하기 위해 테이블을 분해하는 과정을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">정규화</div></details>
+<h3>SQL 87. 제1정규형 <span class="tag">SQL</span></h3>
+<div class="question">테이블의 각 속성 값이 더 이상 분해되지 않는 원자값이어야 하는 정규형을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">제1정규형 또는 1NF</div></details>
+<h3>SQL 88. 인덱스 <span class="tag">SQL</span></h3>
+<div class="question">조회 속도를 높이기 위해 컬럼에 생성하는 자료구조를 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">인덱스</div></details>
+<h3>SQL 89. 뷰 <span class="tag">SQL</span></h3>
+<div class="question">하나 이상의 테이블을 기반으로 만든 가상 테이블을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">VIEW 또는 뷰</div></details>
+<h3>SQL 90. 시퀀스 <span class="tag">SQL</span></h3>
+<div class="question">일련번호처럼 증가하는 숫자 값을 생성하는 데이터베이스 객체를 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">SEQUENCE 또는 시퀀스</div></details>
+<h3>SQL 91. 트랜잭션 원자성 <span class="tag">SQL</span></h3>
+<div class="question">트랜잭션의 ACID 특성 중 모두 수행되거나 모두 취소되어야 한다는 성질을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">원자성 또는 Atomicity</div></details>
+<h3>SQL 92. 트랜잭션 일관성 <span class="tag">SQL</span></h3>
+<div class="question">트랜잭션 전후 데이터 무결성이 유지되어야 한다는 ACID 성질을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">일관성 또는 Consistency</div></details>
+<h3>SQL 93. 트랜잭션 고립성 <span class="tag">SQL</span></h3>
+<div class="question">동시에 실행되는 트랜잭션이 서로 간섭하지 않아야 한다는 ACID 성질을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">고립성 또는 Isolation</div></details>
+<h3>SQL 94. 트랜잭션 지속성 <span class="tag">SQL</span></h3>
+<div class="question">커밋된 결과가 장애 후에도 보존되어야 한다는 ACID 성질을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">지속성 또는 Durability</div></details>
+<h3>SQL 95. CASCADE <span class="tag">SQL</span></h3>
+<div class="question">참조되는 행 삭제 시 관련 자식 행도 함께 삭제되도록 하는 옵션을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">ON DELETE CASCADE</div></details>
+<h3>SQL 96. RESTRICT <span class="tag">SQL</span></h3>
+<div class="question">다른 객체가 참조 중이면 삭제를 제한하는 옵션/동작을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">RESTRICT</div></details>
+<h3>SQL 97. LIMIT <span class="tag">SQL</span></h3>
+<div class="question">조회 결과 중 처음 10행만 가져오는 대표 절을 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">LIMIT 10</div></details>
+<h3>SQL 98. OFFSET <span class="tag">SQL</span></h3>
+<div class="question">처음 20행을 건너뛰고 조회할 때 사용하는 절 키워드를 쓰시오.</div>
+<details><summary>정답 보기</summary><div class="answer">OFFSET</div></details>
+<h3>SQL 99. 서브쿼리 위치 <span class="tag">SQL</span></h3>
+<div class="question">SELECT, FROM, WHERE 절 안에 포함된 SELECT 문을 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">서브쿼리</div></details>
+<h3>SQL 100. 트리거 <span class="tag">SQL</span></h3>
+<div class="question">테이블에 INSERT, UPDATE, DELETE 등이 발생했을 때 자동 실행되도록 정의하는 데이터베이스 객체를 무엇이라고 하는가?</div>
+<details><summary>정답 보기</summary><div class="answer">TRIGGER 또는 트리거</div></details>
+
+<hr>
+<p class="meta">총 400문항 생성 완료</p>
+</body>
+</html>
